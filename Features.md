@@ -41,10 +41,11 @@
 
 ## cron
 
-- clean duplicates
+- clean duplicates by quality
 - download new files
 
 ## ip whitelist/blacklist
 
+- valid by whitelist
 - block by blacklist
 - block by country
