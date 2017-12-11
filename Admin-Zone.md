@@ -1,0 +1,63 @@
+# Admin Zone (Menu Elements)
+
+## PHPLiteAdmin
+
+If [PHPLiteAdmin](https://www.phpliteadmin.org/) found in base folder (file: `phpliteadmin.php`) can edit database in easy way.
+
+## Config
+
+Can show and edit `config.php` if needed.
+
+## Scrapperweb
+
+Search webs configured in `config.sw.php` for new downloads.
+
+## Paste Links
+
+Paste supported links (elink, magnet and torrent) or links recognized by scrapperweb.
+
+## Logs
+
+Give access to log list:
+ - System Logs
+ - LogMedia: files in download folder
+ - LogMInfo: List of media info
+ - LogPlayed: played user elements
+ - Cron: cron logs results
+
+## Join Elements
+
+Replace media info element with other, and re asing all files to element. With this can join same element with diferent laguages.
+
+## Identify
+
+List files and ident status:
+ - unknown mediainfo but not checked (idmediainfo=0)
+ - unknown mediainfo but checked and not finded (idmediainfo=-1, need to manual detect or can be deleted if configured)
+ - file detected and assigned (idmediainfo>0 and can be reasigned)
+
+### Identify action:
+
+Actions:
+ - Search: search on web for posible title/imdb
+ - Episode List: try to search for episodes with title field
+ - Set Title: set title/type/season/episode with selected scrapper if finded
+ - Set Title Force Existent: try to set to title/type/season/episode if exist in db
+ - Clean Media: set file to unknown, and can be auto detected in next cron or manualy
+
+### Identify Auto:
+
+ Force auto detect file with cron autodetect scrapper
+
+### Delete:
+ 
+ Delete idmedia in DB
+
+
+### Delete File:
+ 
+ Delete idmedia in DB and file
+
+## Users
+
+User list. Can add, change pass or set admin.
