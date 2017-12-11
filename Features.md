@@ -4,6 +4,7 @@
 
 - base stream to webm/aac format (checking other formats)
 - html5 web player with:
+  - continue from last play
   - change to specific time
   - quality selector
   - audio tracks selector
