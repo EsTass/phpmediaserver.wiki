@@ -11,6 +11,9 @@
 ## run on windows?
  - No idea only tested on linux. Check all paths to needed apps and try.
 
+## error 401 from my Lan IPs with country ip blocks enabled
+ - Add Lan IPs to `whitelist` table
+
 ## login slow or load login slow
  - Disable cron before start `config:O_CRON = FALSE`
  - check downloads folder selected `config:PPATH_DOWNLOADS`
