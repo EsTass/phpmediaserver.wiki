@@ -43,6 +43,7 @@ Actions:
  - Episode List: try to search for episodes with title field
  - Set Title: set title/type/season/episode with selected scrapper if finded
  - Set Title Force Existent: try to set to title/type/season/episode if exist in db
+ - New Media: create mediainfo manualy and assign to file selected
  - Clean Media: set file to unknown, and can be auto detected in next cron or manualy
 
 ### Identify Auto:
