@@ -49,3 +49,21 @@
 - valid by whitelist
 - block by blacklist
 - block by country
+
+## recover hdd space
+
+- filter files by size, duration, rating, year
+- preview and delete mode
+
+## iptv channels
+
+- iptv channel list and transcode
+- import m3u8 and check for valids
+- check and clean invalids with cron
+- autoupdate list from urls m3u8 with cron or manual
+
+## mini dlna server for lan
+
+- bind to ip only for local lan
+- list by genres
+- only tested with vlc is very basic
