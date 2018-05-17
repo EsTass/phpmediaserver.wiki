@@ -62,3 +62,19 @@ Actions:
 ## Users
 
 User list. Can add, change pass or set admin.
+
+## Recover hard drive space
+
+Can filter by filesize, year, rating, duration or year. Preview and full delete
+
+## LiveTV
+
+List of iptv channels with add, update, check or/and delete and m3u8 list import
+
+## LiveTV URLS
+
+List of URLs for download and import with cron on m3u8 format. Time to update and clean failed: config::O_CRON_VLONG_TIME
+
+## DLNA
+
+Send forced boadcast for DLNA in configured lan and wait for more responses. Only to forced detection, DLNA broadcast every cronshort time (60 minutes default)
