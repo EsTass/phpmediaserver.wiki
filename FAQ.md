@@ -62,3 +62,10 @@
 
 ## xampp/lampp error ffmpeg/fprobe
  - its a problem with lib versions in xampp and system are diferent, check logs
+
+## dlna server not finded
+ - force detection with DLNA menu in web first then search on player, if finded and sended web browser stop loading and show broadcast info, check paths on info
+
+## dlna finded but fail recover any data
+ - its only a test and very basic, only checked with vlc
+ - to be sure config paths are ok test with vlc->utils->show messages and verbose = 2, select "Plug&Play Universal" in "Playlist" then check paths on log with web browser and fix configs (change in url to test '&ObjectID=' with '?ObjectID=')
