@@ -52,3 +52,15 @@ while true; do
         sleep 300
 done
 ```
+
+## JDownloader
+- Configured in config::PPATH_WEBSCRAP_JDOWNLOADER_FOLDER
+- Create for each download url a file.crawljob that can be imported by JDownloader
+- JDownloader can be configure to watch that folder and autoimport crawljob files (import, add to downloads and start download config needed)
+
+## Plowshare
+- direct download by config::PPATH_WEBSCRAP_PLOWSHARE_CMD
+- plowshare can use external captcha resolver like cmd example provided (9kw)
+
+## Youtube
+- example provided searching on duckduckgo and downloading with youtube-dl
