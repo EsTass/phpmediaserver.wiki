@@ -1,6 +1,7 @@
 # Adding p2p links
 
 With cron or `menu->scrappweb` can download new torrent files or add to app with cmd, but commands are launched with apache user and its better way to add to text file and app monitor that folder/txtfile (`echo "%MAGNET%" >> '/downloads/myfiletomonitormagnets.txt'`).
+With `menu->webspider` can extract valid links (amule, magnet, torrent or direct download) and send to external app for download. Can be configure `deep` for exclude external links or max links to check.
 
 ## Torrents
 
