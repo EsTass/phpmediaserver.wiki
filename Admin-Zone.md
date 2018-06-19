@@ -16,6 +16,10 @@ Search webs configured in `config.sw.php` for new downloads.
 
 Paste supported links (elink, magnet and torrent) or links recognized by scrapperweb.
 
+## WebSpider
+
+Search in links and sublinks (configured on form) for amule, torrents, magnets and direct downloads links (dd links configured in config::O_WEBSPIDER_DD_DOMAINS and send to jdownloader)
+
 ## Logs
 
 Give access to log list:
