@@ -10,7 +10,7 @@
   - audio tracks selector
   - subs track selector (can select but incomplete, not showing)
 - realtime encoding from all formats and containers supported by ffmpeg
-- download files sending to external app like amule, tranmission, jdownloader or any other with cmd or watch folder support
+- download files
 
 ## admin zone
 
@@ -44,7 +44,7 @@
 ## cron
 
 - clean duplicates by quality
-- download new files
+- download new files sending to external app like amule, tranmission, jdownloader or any other with cmd or watch folder support
 
 ## ip whitelist/blacklist
 
@@ -68,4 +68,4 @@
 
 - bind to ip only for local lan
 - list by genres
-- only tested with vlc is very basic
+- only tested with vlc and android (testers needed)
