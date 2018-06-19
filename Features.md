@@ -10,7 +10,7 @@
   - audio tracks selector
   - subs track selector (can select but incomplete, not showing)
 - realtime encoding from all formats and containers supported by ffmpeg
-- download files
+- download files sending to external app like amule, tranmission, jdownloader or any other with cmd or watch folder support
 
 ## admin zone
 
@@ -34,10 +34,12 @@
 
 ## help with downloads
 
-- elinks, magnets and torrents support with search over web pages
+- elinks, magnets, torrents and direct download support with search over web pages
 - paste links and assign to type, search over configured web searchs if needed
 - web search filtered by size or exist
+- webspider with control on how many sublinks check and send to amule, torrent or direct download
 - integrated with cron
+- easy way to send links to any amule, torrent or direct download app with cmd or send files to folder (watch folder needed in app)
 
 ## cron
 
