@@ -76,7 +76,7 @@ $G_SCRAPPERS_KEY = array(
 Download last version on ~/Downloads/phpmediaserver
 ```
 cd ~/Downloads
-git https://github.com/EsTass/phpmediaserver.git
+git clone https://github.com/EsTass/phpmediaserver.git
 ```
 
 ***
