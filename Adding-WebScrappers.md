@@ -57,6 +57,16 @@ Example for `examplesite.biz` where:
                 'linksappend' => 'https://www.examplesite.biz',
                 //html object have links: a or function
                 'linksobject' => 'a',
+                //alternative mode to get title
+                'linkstitle' => array( 'mode', param1, param2, ... ),
+                    //Modes
+                    'linkstitle' => array( 'inhtml', (-/+)sizetosearch, pre-text, posttext ),
+                    'linkstitle' => array( 'inurl', pre-text, posttext )
+                //Extract image from search and use on list
+                'linksimage' => array( 'mode', param1, param2, ... ),
+                    //Modes
+                    'linksimage' => array( 'inhtml', (-/+)sizetosearch, pre-text, posttext ),
+                    'linksimage' => array( 'near' ),
                 //String needed in linkTitle to be valid
                 'linktitleneeded' => array(),
                 //String needed in linkURL to be valid
@@ -376,6 +386,8 @@ Define:
 - urlbase: if not search string links are extracted from this url. This value is used too for detect scrapped used when links are pasted on `MENU->PASTELINKS` comparing this domain with each url pasted.
 - linksappend: sometimes webs have relative links and its needed to add domain to url extracted
 - linksobject: HTML object to get links on page, can be function like `webscrap_extract_links_all_html` to extract all links in pure html, when links not in any object (like in javascript)
+- linkstitle: if link data, title or alt get a not valid title alternative mode can be used, `inhtml` can search between params and get a valid title or `inurl` to extract title from url between params or last part of url
+- linksimage: can get nearest image (mode `near`) or extract from html between params (mode `inhtml`) and show in search list result
 - linktitleneeded: strings needed in title to be valid link (any of them)
 - linkurlneeded: string needed in url to be valid link (any of them)
 - linktitleexclude: strings to ban url for valid (any of them)
@@ -399,6 +411,16 @@ When search or explore action sended this part return array of titles=>urls to b
                 'linksappend' => 'https://www.examplesite.biz',
                 //html object have links: a or function
                 'linksobject' => 'a',
+                //alternative mode to get title
+                'linkstitle' => array( 'mode', param1, param2, ... ),
+                    //Modes (one of them)
+                    'linkstitle' => array( 'inhtml', (-/+)sizetosearch, pre-text, posttext ),
+                    'linkstitle' => array( 'inurl', pre-text, posttext )
+                //Extract image from search and use on list
+                'linksimage' => array( 'mode', param1, param2, ... ),
+                    //Modes (one of them)
+                    'linksimage' => array( 'inhtml', (-/+)sizetosearch, pre-text, posttext ),
+                    'linksimage' => array( 'near' ),
                 //String needed in linkTitle to be valid
                 'linktitleneeded' => array(),
                 //String needed in linkURL to be valid
