@@ -69,6 +69,8 @@ $G_SCRAPPERS_KEY = array(
         'thetvdb' => 'APIKEY',
     );
 ```
+### [PHP-IMDB-Grabber](https://github.com/FabianBeiner/PHP-IMDB-Grabber)
+Download and copy class file (`imdb.class.php`) to `core/` folder.
 
 ***
 
