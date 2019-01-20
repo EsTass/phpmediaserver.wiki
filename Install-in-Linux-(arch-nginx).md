@@ -2,8 +2,7 @@
 
 # TODO: 
 - set https config to nginx
-- set block web access on `cache` folder
-- set block web access on `.htaccess` file
+- check security accessing files and subfolders
 
 Full example install on arch linux in default folders:
 
@@ -111,6 +110,10 @@ nano /etc/nginx/nginx.conf
 And set as Arch guide to `server{` group in end to add support to php-fpm:
 ```
         #ADDED to server{
+        location ~ /(ms/.htaccess|ms/core|ms/cache|ms/actions|ms/lang) {
+                deny all;
+                return 404;
+        }
         location ~ \.php$ {
                 fastcgi_pass unix:/run/php-fpm/php-fpm.sock;
                 #fastcgi_pass 127.0.0.1:9000;
