@@ -369,7 +369,7 @@ or
 ```
 https://192.168.1.100/ms/?cronlaunch=1
 ```
-Then you can check if cron started in `MENU->CRON`, check for errors in configs params and show detected titles. Sometimes titles are bad detected and need to be manual detected in `MENU->LOGMEDIA` (detected something but bad detected) or `MENU->IDENTIFY` (not detected (IDMEDIAINFO=-1) or waiting for cron to detect (IDMEDIAINFO=0)).
+Then you can check if cron started in `MENU->CRON`, check for errors in configs params and show detected titles. Sometimes titles are bad detected and need to be manual detected in `MENU->IDENTIFY` (not detected (IDMEDIAINFO=-1) or waiting for cron to detect (IDMEDIAINFO=0)).
 
 After first cron launch cant be forced relaunch after 1 hour (O_CRON_SHORT_TIME), to force its needed to delete entrys in `logs` table with `action=cron_hour` (short cron) and `action=cron` (long cron).
 
