@@ -8,26 +8,27 @@
   - change to specific time
   - quality selector
   - audio tracks selector
-  - subs track selector (can select but incomplete, not showing)
+  - subs track selector
 - realtime encoding from all formats and containers supported by ffmpeg
 - download files
 
 ## admin zone
 
 - logs
+- identify files
 - users
 - cron
 - config
 
 ## logs
 
-- list actions, cron, files and media info
+- list actions on webserver
 
 ## identify files
 
 - full scan download folder with exclude folders and extensions (incomplete downloads)
-- cron base auto identify media with the help of www.filebot.net (others configurable)
-- show not auto identified files and help with it, showing chapters, search on web for valid titles and posibles seasons/episodes (provided by: www.filebot.net, www.omdbapi.com, www.thetvdb.com)
+- cron base auto identify media with the help of www.filebot.net and pymediaident (others configurable)
+- show not auto identified files and help with it, showing chapters, search on web for valid titles and posibles seasons/episodes (provided by: www.filebot.net, www.omdbapi.com, www.thetvdb.com, PHP-IMDB-Grabber and pymediaident)
 - join media splited by diferents languajes
 - complete images (poster, landscape, etc) by web search
 - integrated with cron
