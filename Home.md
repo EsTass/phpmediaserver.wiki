@@ -2,8 +2,11 @@
 
 ## Screenshots
 
-![phpmediaserver](https://media.giphy.com/media/8A7qPRuF8jzRcaQiyj/giphy.gif)
-![phpmediaserver1](http://i67.tinypic.com/33opaiv.png)
+![phpmediaserver](https://media.giphy.com/media/kBkna0rSjksQyQlfZ3/source.gif)
+
+[IMG1](https://i.postimg.cc/d1DTSmDV/1.png)
+[IMG2](https://i.postimg.cc/yxZ371mq/2.png)
+[IMG3](https://i.postimg.cc/DZDbVJbd/3.png)
 
 ## Description
 A bunch of utilities for:
