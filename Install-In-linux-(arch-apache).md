@@ -218,7 +218,7 @@ define( 'O_LANG', 'def' );
 //LANGUAJE AUDIO TRACK select channel on play
 define( 'O_LANG_AUDIO_TRACK', array( 'english', 'eng', 'us' ) );	
 ```
-- IP Countrys allowed, if empty all allowed (example for only spain IPs)(by default `192.168.*.*` and `10.0.*.*` lans are outside BAN system):
+- IP Countrys allowed, if empty or FALSE all allowed (example for only spain IPs)(by default `192.168.*.*` and `10.0.*.*` lans are outside BAN system):
 ```
 //Countrys allowed (http://www.geoplugin.net)
 define( 'O_COUNTRYALLOWED', array( 'Spain' ) );
