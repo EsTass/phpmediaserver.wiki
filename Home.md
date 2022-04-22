@@ -30,6 +30,8 @@ A bunch of utilities for:
  - Mini dlna server thanks to: https://github.com/ttyridal/phpdlna && https://github.com/ampache/ampache/ (tested vlc and android)
  - [Kodi pluging](https://github.com/EsTass/phpmediaserver-kodi)
  - Multilanguaje (lang/CODE.php and select on config, default ENG)
+ - AMD Hardware vaapi transcoding support
+ - NVIDIA Hardware nvenc transcoding support
 
 ## Default User (Important: change pass on first login)
  - User: admin
