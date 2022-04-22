@@ -235,6 +235,21 @@ define( 'O_MENU_GENRES',
 	//HEIGHT HD
 	define( 'O_VIDEO_HD_HEIGHT', '720' );
 ```
+- Hardware transcoding support to all users or only admins
+```
+
+	
+	//ADD AMDGPU HARDWARE ENCONDING
+        //TESTED ON LINUX
+	define( 'O_VIDEO_AMDGPU_ENCODE', FALSE );
+	define( 'O_VIDEO_AMDGPU_ENCODE_ADMIN', FALSE );
+
+	//ADD NVIDIA HARDWARE ENCONDING
+        //TESTED ON LINUX
+	define( 'O_VIDEO_NVIDIA_ENCODE', FALSE );
+	define( 'O_VIDEO_NVIDIA_ENCODE_ADMIN', FALSE );
+
+```
 - Config video file identfiers (what you have selected in `Recomended` or all). `O_SCRAP_CRON` is the scrapper used in cron autoidentify system, for now only `pymi` and `filebot` can be selected (more incoming)
 ```
 	//function.[scrapper].php to include
