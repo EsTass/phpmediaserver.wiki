@@ -28,7 +28,7 @@
 
 - full scan download folder with exclude folders and extensions (incomplete downloads)
 - cron base auto identify media with the help of www.filebot.net and pymediaident (others configurable)
-- show not auto identified files and help with it, showing chapters, search on web for valid titles and posibles seasons/episodes (provided by: www.filebot.net, www.omdbapi.com, www.thetvdb.com, PHP-IMDB-Grabber and pymediaident)
+- show not auto identified files and help with it, showing chapters, search on web for valid titles and posibles seasons/episodes (provided by: www.filebot.net, www.omdbapi.com, www.thetvdb.com, PHP-IMDB-Grabber, pymediaident and filmaffinity)
 - join media splited by diferents languajes
 - complete images (poster, landscape, etc) by web search
 - integrated with cron
