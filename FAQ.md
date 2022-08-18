@@ -7,6 +7,7 @@
 
 ## cpu needed for transcoding?
  - My test setup is FX-4130 with Arch: 4 SD or 1 HD + 2 SD streams without problem with default config
+ - Tested in new setup with amd 3000g and 8Gb of RAM with Arch: 3 HD streams with vaapi or 3 SD streams without vaapi with default config
 
 ## run on windows?
  - No idea only tested on linux. Check all paths to needed apps and try.
